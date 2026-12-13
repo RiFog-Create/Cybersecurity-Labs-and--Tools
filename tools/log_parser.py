@@ -1,3 +1,6 @@
+# A simple program in python to find and capture possible log entries for malicious system breaking via checking system logs 
+
+
 #!/usr/bin/env python3
 import re
 import sys
